@@ -1,0 +1,79 @@
+/* 2027 정기총회 페이지 디자인 토큰
+   기준: https://opengirok.campaignus.me/ (2026-12-16 확인) */
+
+@import url("https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.css");
+@import url("https://cdn.jsdelivr.net/gh/fonts-archive/GangwonEduPower/GangwonEduPower.css");
+
+:root {
+  /* 색 */
+  --color-brand: #d0112c;       /* 정보공개센터 레드 */
+  --color-text: #212121;        /* 본문 */
+  --color-heading: #000000;     /* 제목 */
+  --color-sub: #747474;         /* 보조 글자 */
+  --color-bg: #ffffff;
+  --color-bg-soft: #f7f6f6;     /* 안내 상자 */
+  --color-line: #e5e7eb;        /* 구분선 */
+  --color-footer: #222222;
+
+  /* 글꼴 */
+  --font-title: "GangwonEdu Power", GangwonEduPower, Pretendard, sans-serif;
+  --font-body: Pretendard, -apple-system, "Malgun Gothic", sans-serif;
+
+  /* 글자 크기 */
+  --fs-hero: 64px;
+  --fs-hero-box: 56px;
+  --fs-section: 34px;
+  --fs-card: 20px;
+  --fs-body: 16px;
+  --fs-button: 14px;
+
+  /* 모양 */
+  --max-width: 1280px;
+  --radius: 0;                  /* 버튼·상자 모두 각지게 */
+  --notice-bar: 3.5px solid var(--color-brand);
+  --button-padding: 12px 24px;
+  --hero-box-padding: 6px 20px 10px;
+}
+
+body {
+  font-family: var(--font-body);
+  font-size: var(--fs-body);
+  color: var(--color-text);
+  background: var(--color-bg);
+}
+
+h1, h2, h3 {
+  font-family: var(--font-title);
+  font-weight: 700;
+  color: var(--color-heading);
+}
+
+.btn {
+  display: inline-block;
+  padding: var(--button-padding);
+  background: var(--color-brand);
+  color: #fff;
+  font-size: var(--fs-button);
+  font-weight: 700;
+  border-radius: var(--radius);
+}
+
+.link-more {
+  color: var(--color-brand);
+  font-weight: 800;
+}
+
+.notice {
+  background: var(--color-bg-soft);
+  border-left: var(--notice-bar);
+  padding: 16px 20px;
+}
+
+/* 히어로 제목: 줄마다 빨강 박스 */
+.hero-title span {
+  display: inline-block;
+  background: var(--color-brand);
+  color: #fff;
+  font-size: var(--fs-hero-box);
+  padding: var(--hero-box-padding);
+}
